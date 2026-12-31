@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA",
+  "description": "NEXORA: Build. Hustle. Rule. 3D open-world creator platform with arcade worlds, contract construction, Bloodline Entrepreneur Academy, driving, and Oras store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
